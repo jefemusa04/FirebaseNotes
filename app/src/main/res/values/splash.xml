@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Define el tema para el Splash Screen -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+
+        <!--El ícono que quieres mostrar. Referencia a tu imagen en drawable. -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/notas</item>
+
+        <!-- (Opcional) Color de fondo del splash screen. -->
+        <!-- Puedes usar un color que ya tengas definido o un nuevo color como #FFFFFF para blanco. -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <!-- El tema que se usará cuando el splash screen termine y tu app se muestre. -->
+        <!-- Debe ser el tema principal de tu app, el que está en themes.xml -->
+        <item name="postSplashScreenTheme">@style/Theme.FirebaseNotes</item>
+
+    </style>
+</resources>

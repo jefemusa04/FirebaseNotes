@@ -15,7 +15,6 @@ import com.example.firebasenotes.navigation.NavManager
 import com.example.firebasenotes.ui.theme.FirebaseNotesTheme
 import com.example.firebasenotes.viewModels.LoginViewModel
 import com.example.firebasenotes.viewModels.NotesViewModel
-import com.example.firebasenotes.views.login.TabsView
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

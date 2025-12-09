@@ -1,9 +1,12 @@
 package com.example.firebasenotes.model
 
+import com.google.firebase.firestore.DocumentId
+
 data class NotesState(
-    val emailUser: String = "",
+    @DocumentId val idDoc: String = "",
+    val userId: String = "",
     val title: String = "",
     val note: String = "",
-    val date: String = "",
-    val idDoc: String = ""
+    val date: String = ""
+    // El campo emailUser ya no es necesario
 )
